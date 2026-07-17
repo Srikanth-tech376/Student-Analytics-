@@ -1,0 +1,6 @@
+course_id,name,department_id,credits,max_marks
+CS101,Intro to Programming,CS,4,100
+CS201,Data Structures,CS,4,100
+MATH101,Calculus I,MATH,3,100
+MATH201,Linear Algebra,MATH,3,100
+PHY101,Mechanics,PHY,3,100

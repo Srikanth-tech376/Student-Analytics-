@@ -1,0 +1,22 @@
+2026-07-17 05:18:26 | INFO     | main                 | Starting Student Analytics Platform demo run.
+2026-07-17 05:18:26 | INFO     | database             | Database initialized at '/home/claude/student_analytics_platform/student_analytics.db'.
+2026-07-17 05:18:26 | INFO     | database             | Bulk insert complete: 3 succeeded, 0 failed.
+2026-07-17 05:18:26 | INFO     | data_handler         | Imported 3 departments from /home/claude/student_analytics_platform/data/departments.csv (0 failed).
+2026-07-17 05:18:26 | INFO     | database             | Bulk insert complete: 5 succeeded, 0 failed.
+2026-07-17 05:18:26 | INFO     | data_handler         | Imported 5 courses from /home/claude/student_analytics_platform/data/courses.csv (0 failed).
+2026-07-17 05:18:26 | INFO     | database             | Bulk insert complete: 20 succeeded, 0 failed.
+2026-07-17 05:18:26 | INFO     | data_handler         | Imported 20 students from /home/claude/student_analytics_platform/data/students.csv (0 failed).
+2026-07-17 05:18:26 | INFO     | database             | Bulk insert complete: 132 succeeded, 0 failed.
+2026-07-17 05:18:26 | INFO     | data_handler         | Imported 132 exam records from /home/claude/student_analytics_platform/data/exam_records.csv (0 failed).
+2026-07-17 05:18:26 | INFO     | database             | Bulk insert complete: 495 succeeded, 0 failed.
+2026-07-17 05:18:26 | INFO     | data_handler         | Imported 495 attendance records from /home/claude/student_analytics_platform/data/attendance_records.csv (0 failed).
+2026-07-17 05:18:28 | INFO     | visualization        | Saved chart: /home/claude/student_analytics_platform/charts/department_comparison.png
+2026-07-17 05:18:28 | INFO     | visualization        | Saved chart: /home/claude/student_analytics_platform/charts/class_comparison.png
+2026-07-17 05:18:28 | INFO     | visualization        | Saved chart: /home/claude/student_analytics_platform/charts/at_risk_distribution.png
+2026-07-17 05:18:28 | INFO     | visualization        | Saved chart: /home/claude/student_analytics_platform/charts/attendance_overview.png
+2026-07-17 05:18:28 | INFO     | visualization        | Saved chart: /home/claude/student_analytics_platform/charts/performance_vs_attendance.png
+2026-07-17 05:18:28 | INFO     | visualization        | Saved chart: /home/claude/student_analytics_platform/charts/trend_STU001.png
+2026-07-17 05:18:28 | INFO     | report_generator     | Generated administrator report.
+2026-07-17 05:18:28 | INFO     | data_handler         | Exported JSON report to /home/claude/student_analytics_platform/outputs/admin_report.json
+2026-07-17 05:18:29 | INFO     | report_generator     | Generated teacher report for PHY/B
+2026-07-17 05:18:29 | INFO     | data_handler         | Exported JSON report to /home/claude/student_analytics_platform/outputs/teacher_report_PHY_B.json

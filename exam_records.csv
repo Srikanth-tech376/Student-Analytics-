@@ -1,0 +1,21 @@
+student_id,name,department_id,class_section,enrollment_year,email,guardian_contact
+STU001,Ananya Sharma,PHY,B,2023,ananya.sharma@college.edu,+91-9339670711
+STU002,Kabir Verma,PHY,A,2025,kabir.verma@college.edu,+91-9553035110
+STU003,Diya Sharma,CS,A,2023,diya.sharma@college.edu,+91-9642621108
+STU004,Riya Sharma,PHY,A,2025,riya.sharma@college.edu,+91-9797808098
+STU005,Meera Iyer,CS,B,2025,meera.iyer@college.edu,+91-9398704996
+STU006,Aarav Patel,PHY,B,2024,aarav.patel@college.edu,+91-9398362082
+STU007,Kabir Gupta,MATH,A,2023,kabir.gupta@college.edu,+91-9507943839
+STU008,Ananya Reddy,MATH,B,2023,ananya.reddy@college.edu,+91-9883543540
+STU009,Rohan Singh,CS,B,2023,rohan.singh@college.edu,+91-9692749116
+STU010,Saanvi Das,MATH,A,2025,saanvi.das@college.edu,+91-9174684276
+STU011,Diya Gupta,MATH,A,2023,diya.gupta@college.edu,+91-9208449460
+STU012,Aditya Nair,MATH,B,2023,aditya.nair@college.edu,+91-9497478786
+STU013,Aadhya Gupta,PHY,B,2025,aadhya.gupta@college.edu,+91-9833953718
+STU014,Vihaan Das,PHY,A,2025,vihaan.das@college.edu,+91-9882893941
+STU015,Myra Patel,MATH,B,2024,myra.patel@college.edu,+91-9787194506
+STU016,Meera Gupta,PHY,B,2023,meera.gupta@college.edu,+91-9345938494
+STU017,Diya Reddy,MATH,B,2023,diya.reddy@college.edu,+91-9326541099
+STU018,Dev Reddy,CS,B,2024,dev.reddy@college.edu,+91-9790256940
+STU019,Rohan Patel,MATH,A,2023,rohan.patel@college.edu,+91-9899925830
+STU020,Meera Singh,MATH,B,2025,meera.singh@college.edu,+91-9528853029
